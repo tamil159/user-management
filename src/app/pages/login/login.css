@@ -1,0 +1,28 @@
+.login-card{
+  width:420px;
+  background:white;
+  padding:35px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,.15);
+  transition:.3s;
+}
+
+.login-card:hover{
+  transform:translateY(-5px);
+}
+
+.login-card h1{
+  color:#1e3a8a;
+  font-size:38px;
+}
+
+button{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:10px;
+  background:linear-gradient(135deg,#2563eb,#1e40af);
+  color:white;
+  font-size:18px;
+  font-weight:600;
+}
